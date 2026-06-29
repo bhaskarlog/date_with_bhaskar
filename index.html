@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Date Flow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+<div class="card">
+<div class="topbar">
+<div class="title">✨ A question worth asking</div>
+<div class="step-count" id="stepCount">Step 1 of 5</div>
+</div>
+ 
+      <div class="content">
+<!-- STEP 1 -->
+<section class="screen active" id="step1">
+<div class="center">
+<div class="heart">♥</div>
+<h1>Garima will you go on a date with me?</h1>
+<div class="sub">Pick one and let the story begin.</div>
+ 
+            <div class="btn-row">
+<button class="btn btn-primary" id="yesBtn">Yes</button>
+<button class="btn btn-outline" id="noBtn">No</button>
+</div>
+</div>
+</section>
+ 
+        <!-- STEP 2 -->
+<section class="screen" id="step2">
+<div style="width:100%;">
+<div class="section-header">
+<div class="icon-box">♥</div>
+<div>
+<h2>What are we feeling?</h2>
+<p>Pick one or more.</p>
+</div>
+</div>
+ 
+            <div class="food-grid" id="foodGrid"></div>
+ 
+            <div class="summary-box">
+<strong>Selected food</strong>
+<div id="foodSummary">Nothing selected yet</div>
+</div>
+ 
+            <div class="nav-row">
+<button class="btn btn-outline" id="foodBack">Back</button>
+<button class="btn btn-rose" id="foodNext">Next</button>
+</div>
+</div>
+</section>
+ 
+        <!-- STEP 3 -->
+<section class="screen" id="step3">
+<div style="width:100%;">
+<div class="section-header">
+<div class="icon-box">📅</div>
+<div>
+<h2>Pick a date</h2>
+<p>June 2026 to December 2030</p>
+</div>
+</div>
+ 
+            <div class="calendar-wrap">
+<div class="calendar-head">
+<button class="month-btn" id="prevMonth">‹</button>
+<div class="month-label" id="monthLabel"></div>
+<button class="month-btn" id="nextMonth">›</button>
+</div>
+ 
+              <div class="weekdays">
+<div>Su</div><div>Mo</div><div>Tu</div><div>We</div><div>Th</div><div>Fr</div><div>Sa</div>
+</div>
+ 
+              <div class="days" id="daysGrid"></div>
+</div>
+ 
+            <div class="date-summary">
+<strong>Selected date</strong>
+<div id="dateSummary">No date selected yet</div>
+</div>
+ 
+            <div class="nav-row">
+<button class="btn btn-outline" id="dateBack">Back</button>
+<button class="btn btn-rose" id="dateNext">Next</button>
+</div>
+</div>
+</section>
+ 
+        <!-- STEP 4 -->
+<section class="screen" id="step4">
+<div style="width:100%;">
+<div class="section-header">
+<div class="icon-box">🕒</div>
+<div>
+<h2>What time?</h2>
+<p>Choose your hour</p>
+</div>
+</div>
+ 
+            <div class="time-list" id="timeList"></div>
+ 
+            <div class="note">
+<strong>Note</strong>
+<div id="timeNote">Time is not selected yet</div>
+</div>
+ 
+            <div class="nav-row">
+<button class="btn btn-outline" id="timeBack">Back</button>
+<button class="btn btn-rose" id="timeNext">Next</button>
+</div>
+</div>
+</section>
+ 
+        <!-- STEP 5 -->
+<section class="screen" id="step5">
+<div style="width:100%;">
+<div class="section-header">
+<div class="icon-box">♥</div>
+<div>
+<h2>Final details</h2>
+<p>Everything you selected</p>
+</div>
+</div>
+ 
+            <div class="final-card">
+<div class="row">
+<div class="label">Ganrima will you go on a date with me?</div>
+<div class="value" id="finalInvite">Yes</div>
+</div>
+<div class="row">
+<div class="label">Food</div>
+<div class="value" id="finalFood">Not selected</div>
+</div>
+<div class="row">
+<div class="label">Date</div>
+<div class="value" id="finalDate">Not selected</div>
+</div>
+<div class="row">
+<div class="label">Time</div>
+<div class="value" id="finalTime">Not selected</div>
+</div>
+ 
+              <div class="quote">Every great love story has a first evening. This is ours.</div>
+</div>
+ 
+            <div class="nav-row">
+<button class="btn btn-outline" id="finalBack">Back</button>
+<button class="btn btn-primary" id="addCalendar">Add to Calendar</button>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+ 
+  <!-- NO MODAL -->
+<div class="modal" id="noModal">
+<div class="modal-box">
+<button class="close" id="closeModal">×</button>
+<div class="modal-emoji">💕✨</div>
+<h3>No is not accepted</h3>
+<p>
+        No is not accepted for a cute girl like you. Please say yes and let us make a lovely memory 💖
+</p>
+<div class="modal-actions">
+<button class="btn btn-rose" id="modalOk">Okay</button>
+</div>
+</div>
+</div>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
